@@ -18,6 +18,6 @@ This project applies **knowledge distillation** to compress RT‑DETR for effici
 
 ├── tests/            (PyCharm testing scripts)
 
-├── demo/             (FPS benchmark results)
+└── demo/             (FPS benchmark results)
 
-└── requirements.txt  (Dependencies)
+
