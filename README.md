@@ -12,12 +12,12 @@ This project applies **knowledge distillation** to compress RT‑DETR for effici
   Benchmarks: accuracy, latency, FPS.
 
 ## 📂 Structure
-├── models/           (contain Trained .pt files (teacher & student))
+├── models/           (contain Trained .pt files (teacher))
 
 ├── notebooks/        (Google Colab notebooks)
 
-├── tests/            (PyCharm testing scripts)
+└── tests/            (PyCharm testing scripts)
 
-└── demo/             (FPS benchmark results)
+
 
 
